@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Local/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Project outputs and user-generated data
+data/
+notebooks/
+
+# Sensitive local licenses/secrets
+config/freesurfer_license.txt
+
+# Scratch/temporary scripts
+code/rough.py

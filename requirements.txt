@@ -1,0 +1,11 @@
+numpy
+pandas
+nibabel
+nilearn
+matplotlib
+seaborn
+scikit-learn
+xgboost
+joblib
+shap
+neuroCombat

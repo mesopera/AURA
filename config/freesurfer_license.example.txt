@@ -1,0 +1,5 @@
+your-email@example.com
+your-license-id
+your-license-key-line-1
+your-license-key-line-2
+your-license-key-line-3
